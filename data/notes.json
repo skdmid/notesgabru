@@ -7,7 +7,8 @@
     "Cost Accounting",
     "Taxation",
     "Economics",
-    "Mathematics"
+    "Mathematics",
+    "Governance and Public Policy"
   ],
   "semesters": [
     "Semester 1",
@@ -34,6 +35,16 @@
       "title": "MACROECONOMICS Theory and Policy",
       "category": "Economics",
       "description": "Author: H.L. Ahuja | Publisher: S. Chand and Company Ltd."
+    },
+    {
+      "semester": "Semester 3",
+      "type": "PDF",
+      "title": "Public Administration | An Introduction to Concept and Theories",
+      "category": "Governance and Public Policy",
+      "uploadedAt": "2026-12-31",
+      "updatedAt": "2026-12-31",
+      "description": "Author: Rumki Basu | Publisher: Sterling Publishers Private Ltd.",
+      "file": "/uploads/public_administration_syllabus_only.pdf"
     }
   ]
 }
