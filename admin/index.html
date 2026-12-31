@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Notesgabru — CMS Admin</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://identity.netlify.com/v1/netlify-identity-widget.js"></script>
+    <style>
+      :root {
+        --ng-bg: #f5f7fb;
+        --ng-surface: #ffffff;
+        --ng-border: #e2e8f0;
+        --ng-text: #0f172a;
+        --ng-accent: #2563eb;
+        --ng-accent-hover: #1d4ed8;
+      }
+
+      body, button, input, textarea, select {
+        font-family: "Inter", system-ui, -apple-system, sans-serif !important;
+      }
+
+      body {
+        background: var(--ng-bg) !important;
+        color: var(--ng-text) !important;
+      }
+
+      header[class*="AppHeader"],
+      [class*="AppHeaderContent"] {
+        background: var(--ng-surface) !important;
+        border-bottom: 1px solid var(--ng-border) !important;
+      }
+
+      aside[class*="SidebarContainer"],
+      [class*="ListCard"],
+      [class*="CollectionTopContainer"],
+      [class*="EditorControlBar"] {
+        background: var(--ng-surface) !important;
+        border-color: var(--ng-border) !important;
+        border-radius: 10px !important;
+      }
+
+      button[class*="PublishButton"],
+      a[class*="CollectionTopNewButton"],
+      button[class*="LoginButton"] {
+        background: var(--ng-accent) !important;
+        color: #fff !important;
+        border-radius: 8px !important;
+        font-weight: 600 !important;
+      }
+
+      button[class*="PublishButton"]:hover,
+      a[class*="CollectionTopNewButton"]:hover,
+      button[class*="LoginButton"]:hover {
+        background: var(--ng-accent-hover) !important;
+      }
+
+      [class*="ListItem"] {
+        border-radius: 8px !important;
+        border-color: var(--ng-border) !important;
+        margin-bottom: 10px !important;
+        background: #fff !important;
+      }
+    </style>
+  </head>
+  <body>
+    <script src="https://unpkg.com/decap-cms@^3.0.0/dist/decap-cms.js"></script>
+  </body>
+</html>
