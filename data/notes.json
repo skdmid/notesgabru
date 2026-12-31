@@ -5,7 +5,9 @@
     "Accounting",
     "Business Law",
     "Cost Accounting",
-    "Taxation"
+    "Taxation",
+    "Economics",
+    "Mathematics"
   ],
   "semesters": [
     "Semester 1",
@@ -24,44 +26,14 @@
   ],
   "notes": [
     {
-      "title": "Financial Accounting — Unit 1 Notes",
-      "category": "Accounting",
-      "semester": "Semester 1",
-      "type": "PDF",
-      "uploadedAt": "2026-12-01",
-      "updatedAt": "2026-12-01",
-      "description": "Core concepts, accounting principles, and journal entry examples.",
-      "file": "/uploads/sample-1.pdf"
-    },
-    {
-      "title": "Business Law — Contract Act Summary",
-      "category": "Business Law",
-      "semester": "Semester 2",
-      "type": "Notes",
-      "uploadedAt": "2026-12-10",
-      "updatedAt": "2026-12-18",
-      "description": "Quick revision sheet covering offer, acceptance, and consideration.",
-      "file": "/uploads/sample-2.pdf"
-    },
-    {
-      "title": "Cost Accounting — Material & Labour",
-      "category": "Cost Accounting",
       "semester": "Semester 3",
-      "type": "Slides",
-      "uploadedAt": "2026-12-15",
-      "updatedAt": "2026-12-15",
-      "description": "Formula sheet and solved problems on EOQ and wage systems.",
-      "file": "/uploads/sample-3.pdf"
-    },
-    {
-      "title": "Income Tax — Heads of Income Overview",
-      "category": "Taxation",
-      "semester": "Semester 4",
-      "type": "PYQ",
-      "uploadedAt": "2026-12-20",
-      "updatedAt": "2026-12-28",
-      "description": "Previous year questions and summary table for exam prep.",
-      "file": "/uploads/sample-4.pdf"
+      "type": "PDF",
+      "uploadedAt": "2026-12-31",
+      "updatedAt": "2026-12-31",
+      "file": "/uploads/macroeconomics_h_l_ahuja.pdf",
+      "title": "MACROECONOMICS Theory and Policy",
+      "category": "Economics",
+      "description": "H.L. Ahuja"
     }
   ]
 }
