@@ -8,7 +8,8 @@
     "Taxation",
     "Economics",
     "Mathematics",
-    "Governance and Public Policy"
+    "Governance and Public Policy",
+    "Marketing Management"
   ],
   "semesters": [
     "Semester 1",
@@ -45,6 +46,16 @@
       "updatedAt": "2026-12-31",
       "description": "Author: Rumki Basu | Publisher: Sterling Publishers Private Ltd.",
       "file": "/uploads/public_administration_syllabus_only.pdf"
+    },
+    {
+      "semester": "Semester 4",
+      "type": "PDF",
+      "title": "Marketing Management | 14th Edition",
+      "category": "Marketing Management",
+      "uploadedAt": "2026-12-31",
+      "updatedAt": "2026-12-31",
+      "description": "Author: Kotler, P. & Keller, K. L. | Publisher Pearson",
+      "file": "/uploads/1666787488kotler_keller_-_marketing_management_14th_edition.pdf"
     }
   ]
 }
