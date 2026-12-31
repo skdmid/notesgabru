@@ -13,8 +13,13 @@ collections:
         label: "Library, Categories & Files"
         file: "data/notes.json"
         fields:
-          - { label: "Site Title", name: "siteTitle", widget: "string", default: "Notesgabru" }
-          - { label: "Tagline", name: "tagline", widget: "string" }
+          - label: "Site Title"
+            name: "siteTitle"
+            widget: "string"
+            default: "Notesgabru"
+          - label: "Tagline"
+            name: "tagline"
+            widget: "string"
 
           - label: "Categories (Create or Delete Directly)"
             name: "categories"
@@ -22,7 +27,10 @@ collections:
             widget: "list"
             collapsed: true
             allow_add: true
-            field: { label: "Category Name", name: "name", widget: "string" }
+            field:
+              label: "Category Name"
+              name: "name"
+              widget: "string"
 
           - label: "Semesters"
             name: "semesters"
@@ -30,7 +38,10 @@ collections:
             widget: "list"
             collapsed: true
             allow_add: true
-            field: { label: "Semester Name", name: "name", widget: "string" }
+            field:
+              label: "Semester Name"
+              name: "name"
+              widget: "string"
 
           - label: "Material Types"
             name: "types"
@@ -38,7 +49,10 @@ collections:
             widget: "list"
             collapsed: true
             allow_add: true
-            field: { label: "Type Name", name: "name", widget: "string" }
+            field:
+              label: "Type Name"
+              name: "name"
+              widget: "string"
 
           - label: "Uploaded Notes & Files"
             name: "notes"
@@ -47,11 +61,38 @@ collections:
             collapsed: true
             summary: "{{fields.title}} — {{fields.category}} ({{fields.semester}}) • Updated {{fields.updatedAt}}"
             fields:
-              - { label: "Title", name: "title", widget: "string" }
-              - label: "Publish Under Category", name: "category", widget: "string", hint: "Enter one of your Categories above (or a new one)" }
-              - label: "Semester", name: "semester", widget: "string", default: "Semester 1" }
-              - label: "Material Type", name: "type", widget: "string", default: "PDF" }
-              - label: "Uploaded Date", name: "uploadedAt", widget: "datetime", date_format: "YYYY-MM-DD", time_format: false, format: "YYYY-MM-DD" }
-              - label: "Last Updated Date", name: "updatedAt", widget: "datetime", date_format: "YYYY-MM-DD", time_format: false, format: "YYYY-MM-DD", hint: "Update this whenever you edit or replace the file" }
-              - { label: "Description", name: "description", widget: "text", required: false }
-              - { label: "File (PDF / Slides / Doc)", name: "file", widget: "file" }
+              - label: "Title"
+                name: "title"
+                widget: "string"
+              - label: "Publish Under Category"
+                name: "category"
+                widget: "string"
+                hint: "Enter one of your Categories above (or a new one)"
+              - label: "Semester"
+                name: "semester"
+                widget: "string"
+                default: "Semester 1"
+              - label: "Material Type"
+                name: "type"
+                widget: "string"
+                default: "PDF"
+              - label: "Uploaded Date"
+                name: "uploadedAt"
+                widget: "datetime"
+                date_format: "YYYY-MM-DD"
+                time_format: false
+                format: "YYYY-MM-DD"
+              - label: "Last Updated Date"
+                name: "updatedAt"
+                widget: "datetime"
+                date_format: "YYYY-MM-DD"
+                time_format: false
+                format: "YYYY-MM-DD"
+                hint: "Update this whenever you edit or replace the file"
+              - label: "Description"
+                name: "description"
+                widget: "text"
+                required: false
+              - label: "File (PDF / Slides / Doc)"
+                name: "file"
+                widget: "file"
